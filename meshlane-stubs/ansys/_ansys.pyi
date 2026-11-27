@@ -5,6 +5,7 @@ from .._mesh import CellBlock as CellBlock, Mesh as Mesh
 from ._cells import Faces as Faces, build_cells as build_cells
 from ._write import write as write
 from _typeshed import Incomplete
+from os import PathLike
 
 class _FluentMesh:
     """The content of a Fluent mesh, as read from a .msh or a .msh.h5 file, with
@@ -25,4 +26,4 @@ class _Parser(_FluentMesh):
     def __init__(self, buf) -> None: ...
     def parse(self) -> None: ...
 
-def read(filename): ...
+def read(filename: str | PathLike[str]): ...

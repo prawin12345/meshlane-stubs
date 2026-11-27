@@ -3,8 +3,8 @@ from .._common import warn as warn
 from .._exceptions import WriteError as WriteError
 from _typeshed import Incomplete
 
-FACE_TYPES: Incomplete
-CELL_TYPES: Incomplete
+FACE_TYPES: dict[str, int]
+CELL_TYPES: tuple[str, ...]
 
 class _Names:
     """Fluent zone names: no blanks or brackets, unique."""

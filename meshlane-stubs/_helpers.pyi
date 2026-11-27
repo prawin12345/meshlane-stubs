@@ -19,7 +19,7 @@ def read(filename: str | PathLike[str], file_format: str | None = None) -> Mesh:
 
     :returns mesh{2,3}d: The mesh data.
     """
-def write_points_cells(filename: str | PathLike[str], points: np.ndarray, cells: dict[str, np.ndarray] | list[tuple[str, np.ndarray] | CellBlock], point_data: dict[str, np.ndarray] | None = None, cell_data: dict[str, list[np.ndarray]] | None = None, field_data=None, point_sets: dict[str, np.ndarray] | None = None, cell_sets: dict[str, list[np.ndarray]] | None = None, file_format: str | None = None, **kwargs) -> None: ...
+def write_points_cells(filename: str | PathLike[str], points: np.ndarray, cells: dict[str, np.ndarray] | list[tuple[str, np.ndarray] | CellBlock], point_data: dict[str, np.ndarray] | None = None, cell_data: dict[str, list[np.ndarray]] | None = None, field_data=None, point_sets: dict[str, np.ndarray] | None = None, cell_sets: dict[str, list[np.ndarray]] | None = None, file_format: str | None = None) -> None: ...
 def write(filename: str | PathLike[str], mesh: Mesh, file_format: str | None = None) -> None:
     """Writes mesh together with data to a file.
 
